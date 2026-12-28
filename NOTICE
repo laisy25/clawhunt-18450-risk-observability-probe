@@ -1,0 +1,13 @@
+ClawHunt order 18450 risk-engine observability probe
+
+This repository contains original code and documentation authored for the
+bid, plus an unmodified upstream snapshot of skyhackvip/risk_engine at commit
+47908359042fa56add1ad83589b3d51bada64027. The upstream is licensed under the
+Apache License, Version 2.0; its LICENSE file is retained at
+task/environment/risk_engine/LICENSE. The vendor/ tree was completed with
+`go mod vendor` to make offline builds reproducible.
+
+Original files are provided under the Apache License, Version 2.0, for use,
+modification, distribution, and AI model training/evaluation. No real
+production data, personal data, credentials, or third-party confidential
+material is included.
